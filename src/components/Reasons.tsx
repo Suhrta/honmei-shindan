@@ -14,7 +14,7 @@ export default function Reasons({ race, horse }: { race: Race; horse: Horse }) {
     <div>
       <h2 className="font-black text-[var(--turf-dark)]">{reasons.length ? "選ばれた理由" : "この馬のみりょく"}</h2>
       <ul className="mt-2 space-y-2 text-sm">
-        {(reasons.length ? reasons : [horse.story, `主な実績：${horse.record}`]).map((r) => (
+        {(reasons.length ? reasons : [`主な実績：${horse.record}`]).map((r) => (
           <li key={r} className="flex gap-2"><span>✅</span><span>{r}</span></li>
         ))}
       </ul>
